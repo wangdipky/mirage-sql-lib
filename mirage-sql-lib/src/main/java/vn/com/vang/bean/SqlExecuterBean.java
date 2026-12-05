@@ -1,7 +1,6 @@
 package vn.com.vang.bean;
 
 import lombok.RequiredArgsConstructor;
-import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 import vn.com.unit.miragesql.miragesql.ClasspathSqlResource;
 import vn.com.unit.miragesql.miragesql.SqlManager;
@@ -13,7 +12,6 @@ import java.util.List;
  * class: SqlExecuterBean
  * author: QuangDK
  */
-@Component
 @RequiredArgsConstructor
 @Transactional
 public class SqlExecuterBean {
